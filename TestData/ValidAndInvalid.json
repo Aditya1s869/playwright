@@ -1,0 +1,9 @@
+{
+    "valid":[{"url":"https://practicetestautomation.com/practice-test-login/","username":"student","passWord":"Password123"},
+            {"url":"https://practicetestautomation.com/practice-test-login/", "username":"student","passWord":"Password123"},
+             {"url":"https://practicetestautomation.com/practice-test-login/","username":"student","passWord":"Password123"}],
+
+   "invalid":[{"url":"https://practicetestautomation.com/practice-test-login/","username":"student1","passWord":"Password123"},
+               {"url":"https://practicetestautomation.com/practice-test-login/","username":"student2","passWord":"Password123"},
+               {"url":"https://practicetestautomation.com/practice-test-login/","username":"student3","passWord":"Password123"}]
+}
